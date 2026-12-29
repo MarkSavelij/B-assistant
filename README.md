@@ -43,13 +43,28 @@ No root. No `AccessibilityService`. No `MediaProjection` popups. No ads, no back
 
 <div align="center">
 
-<img src="assets/demo.gif" alt="B-assistant live demo: instant Google Lens visual search and on-screen translation" width="100%">
-
-<br><br>
-
-<img src="assets/screenshots-en.png" alt="B-assistant setup, instant Google Lens visual search, and live screen translation" width="100%">
+<img src="assets/demo.gif" alt="B-assistant live demo: instant Google Lens visual search and on-screen translation" width="640">
 
 </div>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/shot-setup.png" alt="Default digital assistant settings" width="240">
+      <p><b>1. One-time setup</b> — Select <b>B-assistant</b> as default assistant and keep screen capture enabled.</p>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/shot-lens.png" alt="Instant Google Lens visual search" width="240">
+      <p><b>2. Instant Visual Search</b> — Trigger the assistant gesture to identify objects &amp; text in ~200 ms.</p>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/shot-translate.png" alt="Live on-screen translation in Google Lens" width="240">
+      <p><b>3. Live Screen Translation</b> — Tap Translate to overlay translations directly over images, apps, or manuals.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 

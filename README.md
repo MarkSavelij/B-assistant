@@ -43,7 +43,7 @@ No root. No `AccessibilityService`. No `MediaProjection` popups. No ads, no back
 
 <div align="center">
 
-<img src="assets/demo.gif" alt="B-assistant live demo: instant Google Lens visual search and on-screen translation" width="290">
+<img src="assets/demo.gif" alt="B-assistant live demo: instant Google Lens visual search and on-screen translation" width="340">
 
 *Recorded on a real **Samsung Galaxy Note10 Lite** (Exynos 9810, Android 13) — instant launch into Google Lens visual search + live on-screen translation.*
 
@@ -54,16 +54,16 @@ No root. No `AccessibilityService`. No `MediaProjection` popups. No ads, no back
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img src="assets/shot-setup.png" alt="Default digital assistant settings" width="230"><br>
-      <sub><b>1. One-time setup</b><br>Select <b>B-assistant</b> as default assistant and keep screen capture enabled.</sub>
+      <img src="assets/shot-setup.png" alt="Default digital assistant settings" width="240">
+      <p><b>1. One-time setup</b> — Select <b>B-assistant</b> as default assistant and keep screen capture enabled.</p>
     </td>
     <td align="center" width="33%">
-      <img src="assets/shot-lens.png" alt="Instant Google Lens visual search" width="230"><br>
-      <sub><b>2. Instant Visual Search</b><br>Trigger the assistant gesture — Google Lens identifies objects & text in ~200 ms.</sub>
+      <img src="assets/shot-lens.png" alt="Instant Google Lens visual search" width="240">
+      <p><b>2. Instant Visual Search</b> — Trigger the assistant gesture to identify objects &amp; text in ~200 ms.</p>
     </td>
     <td align="center" width="33%">
-      <img src="assets/shot-translate.png" alt="Live on-screen translation in Google Lens" width="230"><br>
-      <sub><b>3. Live Screen Translation</b><br>Tap Translate to overlay translations directly over images, apps, or manuals.</sub>
+      <img src="assets/shot-translate.png" alt="Live on-screen translation in Google Lens" width="240">
+      <p><b>3. Live Screen Translation</b> — Tap Translate to overlay translations directly over images, apps, or manuals.</p>
     </td>
   </tr>
 </table>

@@ -1,0 +1,68 @@
+name: Bug Report
+description: Report a problem with B-assistant on your device
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please fill in the details below so it can be reproduced and fixed.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (e.g., screenshot not captured, Lens didn't open, delay, crash).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Set B-assistant as default digital assistant
+        2. Trigger assistant gesture from ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & OS / ROM
+      placeholder: "e.g., Samsung Galaxy Note10 Lite (One UI 5.1) / Pixel 7 / LineageOS 21"
+    validations:
+      required: true
+  - type: dropdown
+    id: android_version
+    attributes:
+      label: Android version
+      options:
+        - Android 17
+        - Android 16
+        - Android 15
+        - Android 14
+        - Android 13
+        - Android 12
+        - Android 11
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: B-assistant & Google app versions
+      placeholder: "e.g., B-assistant 1.0.0, Google app 16.x"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Setup checklist
+      options:
+        - label: B-assistant is selected as Default digital assistant app
+        - label: '"Use screenshot" (Analyze on-screen image) is enabled in Digital assistant settings'
+        - label: The Google app is installed and enabled
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logcat output (optional, very helpful)
+      description: "Run: adb logcat -s AssistantInteractionService:* AssistantSession:* LensLauncher:* CaptureFileProvider:* SetupNavigator:*"
+      render: shell

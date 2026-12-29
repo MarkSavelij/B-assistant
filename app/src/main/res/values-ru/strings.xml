@@ -1,0 +1,13 @@
+<!--
+    SPDX-FileCopyrightText: 2026 B-assistant contributors
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="setup_assistant_required">Выберите B-assistant в качестве цифрового помощника по умолчанию.</string>
+    <string name="setup_assist_screenshot_required">Включите «Скриншот» (Анализ экрана) в настройках цифрового помощника.</string>
+    <string name="setup_google_app_disabled">Включите приложение Google для работы Google Объектива.</string>
+    <string name="setup_google_app_missing">Установите приложение Google для работы Google Объектива.</string>
+    <string name="capture_failed">Не удалось сделать скриншот для Google Объектива.</string>
+    <string name="capture_secure_window">Невозможно сделать скриншот защищённого экрана.</string>
+    <string name="settings_open_failed">Не удалось открыть системные настройки.</string>
+</resources>

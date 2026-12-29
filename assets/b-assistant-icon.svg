@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" fill="none">
+  <defs>
+    <linearGradient id="b_grad" x1="24" y1="108" x2="136" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3186FF"/>
+      <stop offset="0.28" stop-color="#3C90FF"/>
+      <stop offset="0.50" stop-color="#00A9BB"/>
+      <stop offset="0.72" stop-color="#0EBC5F"/>
+      <stop offset="0.88" stop-color="#42C868"/>
+      <stop offset="1" stop-color="#60D673"/>
+    </linearGradient>
+    <linearGradient id="a_grad" x1="100" y1="148" x2="175" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FC413D"/>
+      <stop offset="0.32" stop-color="#FC413D"/>
+      <stop offset="0.52" stop-color="#FC5C30"/>
+      <stop offset="0.75" stop-color="#FEB10C"/>
+      <stop offset="0.90" stop-color="#FEC700"/>
+      <stop offset="1" stop-color="#FFE11A"/>
+    </linearGradient>
+  </defs>
+  <path d="M 31.00,15.00 L 80.50,15.00 A 50.50,46.50 0 0 1 122.45,87.38 Q 119.64,90.88 123.82,94.38 A 52.50,48.50 0 0 1 128.68,99.62 A 39.80,42.00 0 0 0 103.15,116.54 A 20.50,20.50 0 0 0 86.50,108.00 L 53.50,108.00 A 4.50,4.50 0 0 0 49.00,112.50 L 49.00,144.50 A 4.50,4.50 0 0 0 53.50,149.00 L 86.50,149.00 A 20.50,20.50 0 0 0 96.06,146.63 A 39.80,42.00 0 0 0 108.99,172.33 A 52.50,48.50 0 0 1 86.50,177.00 L 31.00,177.00 A 14.00,14.00 0 0 1 17.00,163.00 L 17.00,29.00 A 14.00,14.00 0 0 1 31.00,15.00 Z M 53.50,43.00 A 4.50,4.50 0 0 0 49.00,47.50 L 49.00,75.50 A 4.50,4.50 0 0 0 53.50,80.00 L 80.50,80.00 A 18.50,18.50 0 0 0 80.50,43.00 Z" fill="url(#b_grad)"/>
+  <path d="M 157.96,105.00 L 169.50,105.00 A 5.50,5.50 0 0 1 175.00,110.50 L 175.00,171.50 A 5.50,5.50 0 0 1 169.50,177.00 L 157.96,177.00 A 2.46,2.46 0 0 1 155.50,174.54 L 155.50,172.73 Q 155.50,171.53 153.90,172.64 A 35.00,37.20 0 1 1 153.90,109.36 Q 155.50,110.47 155.50,109.27 L 155.50,107.46 A 2.46,2.46 0 0 1 157.96,105.00 Z M 137.50,121.30 A 18.00,19.70 0 1 0 137.50,160.70 A 18.00,19.70 0 1 0 137.50,121.30 Z" fill="url(#a_grad)"/>
+</svg>

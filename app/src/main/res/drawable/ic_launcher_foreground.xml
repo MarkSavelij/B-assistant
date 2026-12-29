@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 B-assistant contributors
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="384"
+    android:viewportHeight="384">
+
+    <path android:pathData="M 127.00,110.50 L 176.50,110.50 A 50.50,46.50 0 0 1 218.45,182.88 Q 215.64,186.38 219.82,189.88 A 52.50,48.50 0 0 1 224.68,195.12 A 39.80,42.00 0 0 0 199.15,212.04 A 20.50,20.50 0 0 0 182.50,203.50 L 149.50,203.50 A 4.50,4.50 0 0 0 145.00,208.00 L 145.00,240.00 A 4.50,4.50 0 0 0 149.50,244.50 L 182.50,244.50 A 20.50,20.50 0 0 0 192.06,242.13 A 39.80,42.00 0 0 0 204.99,267.83 A 52.50,48.50 0 0 1 182.50,272.50 L 127.00,272.50 A 14.00,14.00 0 0 1 113.00,258.50 L 113.00,124.50 A 14.00,14.00 0 0 1 127.00,110.50 Z M 149.50,138.50 A 4.50,4.50 0 0 0 145.00,143.00 L 145.00,171.00 A 4.50,4.50 0 0 0 149.50,175.50 L 176.50,175.50 A 18.50,18.50 0 0 0 176.50,138.50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="120.0"
+                android:startY="203.5"
+                android:endX="232.0"
+                android:endY="177.5">
+                <item android:offset="0.00" android:color="#FF3186FF" />
+                <item android:offset="0.28" android:color="#FF3C90FF" />
+                <item android:offset="0.50" android:color="#FF00A9BB" />
+                <item android:offset="0.72" android:color="#FF0EBC5F" />
+                <item android:offset="0.88" android:color="#FF42C868" />
+                <item android:offset="1.00" android:color="#FF60D673" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M 253.96,200.50 L 265.50,200.50 A 5.50,5.50 0 0 1 271.00,206.00 L 271.00,267.00 A 5.50,5.50 0 0 1 265.50,272.50 L 253.96,272.50 A 2.46,2.46 0 0 1 251.50,270.04 L 251.50,268.23 Q 251.50,267.03 249.90,268.14 A 35.00,37.20 0 1 1 249.90,204.86 Q 251.50,205.97 251.50,204.77 L 251.50,202.96 A 2.46,2.46 0 0 1 253.96,200.50 Z M 233.50,216.80 A 18.00,19.70 0 1 0 233.50,256.20 A 18.00,19.70 0 1 0 233.50,216.80 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="196.0"
+                android:startY="243.5"
+                android:endX="271.0"
+                android:endY="225.5">
+                <item android:offset="0.00" android:color="#FFFC413D" />
+                <item android:offset="0.32" android:color="#FFFC413D" />
+                <item android:offset="0.52" android:color="#FFFC5C30" />
+                <item android:offset="0.75" android:color="#FFFEB10C" />
+                <item android:offset="0.90" android:color="#FFFEC700" />
+                <item android:offset="1.00" android:color="#FFFFE11A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

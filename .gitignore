@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/.idea/
+.DS_Store
+Thumbs.db
+/build/
+/app/build/
+/captures/
+.externalNativeBuild
+.cxx
+local.properties
+
+# Signing keys and local credentials
+keystore.properties
+*.jks
+*.keystore
+
+# Local toolchain, build outputs and logs
+/cache/
+/dist/
+/build.log
+/build.err.log

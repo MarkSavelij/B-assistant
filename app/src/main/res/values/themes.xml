@@ -1,0 +1,10 @@
+<!--
+    SPDX-FileCopyrightText: 2026 B-assistant contributors
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <style name="Theme.BAssistant.NoDisplay" parent="android:Theme.NoDisplay">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

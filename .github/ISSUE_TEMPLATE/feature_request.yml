@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement or new idea for B-assistant
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the use case or pain point.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How would you like it to work? Remember B-assistant aims to stay tiny, fast, and zero-dependency.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context (optional)
+      description: Device details, screenshots, or references to similar tools.

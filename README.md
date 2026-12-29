@@ -55,15 +55,15 @@ No root. No `AccessibilityService`. No `MediaProjection` popups. No ads, no back
   <tr>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-setup.png" alt="Default digital assistant settings" width="230">
-      <p><b>1. One-time setup</b><br>Select <b>B-assistant</b> as default assistant and keep screenshot enabled.</p>
+      <p><b>1. Setup</b><br>Pick default app</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-lens.png" alt="Instant Google Lens visual search" width="230">
-      <p><b>2. Instant Visual Search</b><br>Trigger the assistant gesture to identify objects &amp; text in ~200 ms.</p>
+      <p><b>2. Search</b><br>Lens in ~200 ms</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-translate.png" alt="Live on-screen translation in Google Lens" width="230">
-      <p><b>3. Live Translation</b><br>Tap Translate to overlay text directly over images or manuals.</p>
+      <p><b>3. Translate</b><br>Live on screen</p>
     </td>
   </tr>
 </table>

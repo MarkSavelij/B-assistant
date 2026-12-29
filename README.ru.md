@@ -55,15 +55,15 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-setup.png" alt="Настройки цифрового помощника" width="230">
-      <p><b>1. Настройка за 5 секунд</b><br>Выберите <b>B-assistant</b> помощником и включите анализ изображений.</p>
+      <p><b>1. Настройка</b><br>Выбор за 5 сек</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-lens.png" alt="Мгновенный поиск по экрану в Google Объектив" width="230">
-      <p><b>2. Мгновенный поиск</b><br>Жест помощника сразу открывает Google Объектив за ~200 мс.</p>
+      <p><b>2. Поиск</b><br>Lens за ~200 мс</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-translate.png" alt="Перевод текста на экране в Google Объектив" width="230">
-      <p><b>3. Живой перевод</b><br>Перевод текста прямо поверх фото, приложений и инструкций.</p>
+      <p><b>3. Перевод</b><br>Прямо на фото</p>
     </td>
   </tr>
 </table>

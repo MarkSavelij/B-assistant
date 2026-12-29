@@ -43,30 +43,13 @@
 
 <div align="center">
 
-<img src="assets/demo.gif" alt="Демонстрация работы B-assistant: мгновенный поиск в Google Объектив и живой перевод экрана" width="340">
+<img src="assets/demo.gif" alt="Демонстрация работы B-assistant: мгновенный поиск в Google Объектив и живой перевод экрана" width="100%">
 
-*Записано на реальном **Samsung Galaxy Note10 Lite** (Exynos 9810, Android 13) — мгновенный запуск Google Объектива для распознавания камеры и живой перевод инструкции прямо поверх экрана.*
+<br><br>
+
+<img src="assets/screenshots-ru.png" alt="Настройка B-assistant, мгновенный поиск в Google Объектив и живой перевод экрана" width="100%">
 
 </div>
-
-<br>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/shot-setup.png" alt="Настройки цифрового помощника" width="240">
-      <p><b>1. Настройка за 5 секунд</b> — Выберите <b>B-assistant</b> в качестве помощника и оставьте включённым анализ изображений.</p>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/shot-lens.png" alt="Мгновенный поиск по экрану в Google Объектив" width="240">
-      <p><b>2. Мгновенный поиск (~200 мс)</b> — Вызовите жест помощника, и Google Объектив сразу выделит объект и текст на экране.</p>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/shot-translate.png" alt="Перевод текста на экране в Google Объектив" width="240">
-      <p><b>3. Живой перевод экрана</b> — Нажмите «Перевод», чтобы перевести текст прямо поверх картинок, приложений и инструкций.</p>
-    </td>
-  </tr>
-</table>
 
 ---
 

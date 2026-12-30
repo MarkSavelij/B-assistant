@@ -29,9 +29,9 @@
 
 ## 💡 What is B-assistant?
 
-Google recently pulled the plug on classic **Google Assistant** (and its quick *"Search screen"* / *"Translate screen"* workflow) — leaving millions of Android users stuck with Gemini, regional blocks, or older devices without **Circle to Search**.
+Google recently retired classic **Google Assistant** — and with it, the fastest way to search or translate your screen. Not everyone wants Gemini, not every region has it, and **Circle to Search** is still locked to newer flagships.
 
-**B-assistant** is your **Plan B** — and a play on **B**ack to Assistant.
+Meet your **Plan B** — bringing instant screen search **b**ack to any Android 11+ device.
 
 It registers as a native Android digital assistant (`VoiceInteractionService`) and does **one thing obsessively well**: trigger your normal assistant gesture (long-press Home, corner swipe, or power button) → Android captures a full-resolution screenshot natively → **Google Lens** opens in **~200 ms**, ready to identify objects, copy text, or translate anything on your screen.
 
@@ -55,15 +55,15 @@ No root. No `AccessibilityService`. No `MediaProjection` popups. No ads, no back
   <tr>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-setup.png" alt="Default digital assistant settings" width="230">
-      <p><b>1. Setup</b><br>Pick default app</p>
+      <p><b>1. One-time setup</b><br>Pick <b>B-assistant</b> as default and keep screen capture on.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-lens.png" alt="Instant Google Lens visual search" width="230">
-      <p><b>2. Search</b><br>Lens in ~200 ms</p>
+      <p><b>2. Instant Search</b><br>Use your gesture to open Google Lens in ~200 ms.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="assets/shot-translate.png" alt="Live on-screen translation in Google Lens" width="230">
-      <p><b>3. Translate</b><br>Live on screen</p>
+      <p><b>3. Live Translate</b><br>Tap Translate to read text right over photos or manuals.</p>
     </td>
   </tr>
 </table>
